@@ -1,0 +1,19 @@
+<svg class="svc-ico" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-label="Safe Delivery" role="img">
+  <defs>
+    <linearGradient id="g-delivery" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0c27b"></stop>
+      <stop offset="100%" stop-color="#b88a2e"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="27" height="27" rx="7" fill="url(#g-delivery)"></rect>
+  <rect x="0.5" y="0.5" width="27" height="27" rx="7" fill="none" opacity="0.35" stroke="#b07a3b"></rect>
+
+  <!-- Truck -->
+  <path d="M7.5 16.2v-5.5c0-.7.6-1.2 1.2-1.2h7.1c.7 0 1.2.6 1.2 1.2v1.2h2.2c.4 0 .8.2 1 .6l1.2 2.2c.1.2.2.4.2.7v2c0 .7-.6 1.2-1.2 1.2H8.7c-.7 0-1.2-.6-1.2-1.2v-1.2z" fill="#0b1a2d" opacity="0.95"></path>
+  <path d="M17.2 12.9h2.0l.9 1.7h-2.9v-1.7z" fill="#0b1a2d" opacity="0.95"></path>
+
+  <!-- Wheels -->
+  <circle cx="10.2" cy="19.1" r="1.5" fill="#0b1a2d"></circle>
+  <circle cx="18.8" cy="19.1" r="1.5" fill="#0b1a2d"></circle>
+</svg>

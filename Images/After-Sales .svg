@@ -1,0 +1,17 @@
+<svg class="svc-ico" width="28" height="28" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg" aria-label="After-Sales" role="img">
+  <defs>
+    <linearGradient id="g-aftersales" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0c27b"></stop>
+      <stop offset="100%" stop-color="#b88a2e"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="27" height="27" rx="7" fill="url(#g-aftersales)"></rect>
+  <rect x="0.5" y="0.5" width="27" height="27" rx="7" fill="none" opacity="0.35" stroke="#b07a3b"></rect>
+
+  <!-- Chat bubble -->
+  <path d="M10.2 10.2h7.6c.8 0 1.4.6 1.4 1.4v4.9c0 .8-.6 1.4-1.4 1.4H14l-2.6 2.1v-2.1h-1.2c-.8 0-1.4-.6-1.4-1.4v-4.9c0-.8.6-1.4 1.4-1.4z" fill="#0b1a2d" opacity="0.95"></path>
+  <circle cx="12.2" cy="13.9" r="0.8" fill="#e0a55a"></circle>
+  <circle cx="14" cy="13.9" r="0.8" fill="#e0a55a"></circle>
+  <circle cx="15.8" cy="13.9" r="0.8" fill="#e0a55a"></circle>
+</svg>

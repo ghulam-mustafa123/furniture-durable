@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compare Furniture</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="compare.css">
+</head>
+
+<body>
+  <div class="navy-bg">
+
+        <div class="top-strip">
+            <div class="container wrap">
+                <div>Furniture That Lasts. Style That Inspires.</div>
+                 <div><i class="fa-solid fa-phone" style="color: #b07a3b;"></i> +92-311-2896541</div>
+            </div>
+        </div>
+
+        <header class="navy-bg">
+            <div class="container">
+
+                <div class="head">
+                    <div class="logo">
+                        <a href=""><img src="Images/logo copy.png" alt=""></a>
+                        <small>Premium furniture &amp; home décor</small>
+                    </div>
+                    <div class="nav-wrap">
+                        <nav class="nav" id="desktopNav">
+                            <a href="index.html">Home</a>
+                            <a href="About.html">About</a>
+
+                            <div class="dd">
+                                <button class="dd-btn" type="button">Furniture ▾</button>
+                                <div class="dd-menu">
+                                    <a href="furniture.html">All Furniture</a>
+                                    <a href="furniture.html#sofas">Sofas & Sectionals</a>
+                                    <a href="furniture.html#beds">Beds & Bedroom Sets</a>
+                                    <a href="furniture.html#dining">Dining Sets</a>
+                                    <a href="furniture.html#wardrobe">Wardrobes & Storage</a>
+                                    <a href="furniture.html#office">Office Chairs & Study</a>
+                                    <a href="furniture.html#decor">Home Decor</a>
+                                </div>
+                            </div>
+                            <div class="dd">
+                                <button class="dd-btn" type="button">Brands ▾</button>
+                                <div class="dd-menu">
+                                    <a href="Brands.html">All BRANDS</a>
+                                    <a href="Durian.html">DURIAN</a>
+                                    <a href="Ikea.html">IKEA</a>
+                                    <a href="Interwood.html">INTERWOOD</a>
+                                    <a href="Habitt.html">HABITT</a>
+                                    <a href="Master.html">MASTER</a>
+                                    <a href="Premium.html">PREMIUM+</a>
+                                </div>
+                            </div>
+                            <a class="active" href="Compare.html">Compare</a>
+                            <a href="contact.html">Contact</a>
+                        </nav>
+                    </div>
+
+                    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" type="button">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+
+                <div class="mobile-panel" id="mobilePanel">
+                    <nav class="nav" id="mobileNav">
+                        <a href="index.html">Home</a>
+                        <a href="About.html">About</a>
+
+                        <div class="dd">
+                            <button class="dd-btn" type="button">Furniture ▾</button>
+                            <div class="dd-menu">
+                                <a href="furniture.html">All Furniture</a>
+                                <a href="furniture.html#sofas">Sofas & Sectionals</a>
+                                <a href="furniture.html#beds">Beds & Bedroom Sets</a>
+                                <a href="furniture.html#dining">Dining Sets</a>
+                                <a href="furniture.html#wardrobe">Wardrobes & Storage</a>
+                                <a href="furniture.html#office">Office Chairs & Study</a>
+                                <a href="furniture.html#decor">Home Decor</a>
+                            </div>
+                        </div>
+
+                        <div class="dd">
+                            <button class="dd-btn" type="button">Brands ▾</button>
+                            <div class="dd-menu">
+                                <a href="Brands.html">Brands</a>
+                                <a href="Durian.html">DURIAN</a>
+                                <a href="Ikea.html">IKEA</a>
+                                <a href="Interwood.html">INTERWOOD</a>
+                                <a href="Habitt.html">HABITT</a>
+                                <a href="Master.html">MASTER</a>
+                                <a href="Premium.html">PREMIUM+</a>
+                            </div>
+                        </div>
+
+                        <a class="active" href="Compare.html">Compare</a>
+                        <a href="contact.html">Contact</a>
+                    </nav>
+                </div>
+
+            </div>
+        </header>
+    </div>
+
+    <section class="section2">
+        <div class="main">
+            <div class="mainheadline">
+                <div class="kicker"><span></span> COMPARE</div>
+                <h1>Compare Furniture <br> <span class="smart">Smarter. Faster. Confident.</span></h1>
+                <p>Compare furniture brands side by side — material, dimensions, warranty and price before you buy.</p>
+                <div class="btns">
+                    <button class="shop">Start Comparing</button>
+                    <button class="shp1">Browse Furniture</button>
+                </div>
+            </div>
+            <div class="mainimage">
+                <img src="DurianImages/COMPARE.jpg" alt="">
+            </div>
+        </div>
+    </section>
+  <section class="comparison-tool">
+    <div class="container">
+
+      <div class="tool-head">
+        <div>
+          <h2>Comparison Table</h2>
+          <p>Compare products from DURIAN, IKEA, INTERWOOD, HABITT, MASTER, PREMIUM+</p>
+        </div>
+
+        <div class="tool-actions">
+          <button class="btn-gold" id="addSlotBtn" type="button">Add Item</button>
+          <button class="btn-outline" id="resetBtn" type="button">Reset</button>
+        </div>
+      </div>
+
+      <div class="comparison-table-responsive">
+        <table class="comparison-table" id="compareTable">
+          <thead>
+            <tr id="headRow">
+              <th class="sticky-left">Feature</th>
+
+              <th>
+                <select class="form-select compare-select" data-col="1">
+                  <option value="">Select Item 1</option>
+                </select>
+              </th>
+
+              <th>
+                <select class="form-select compare-select" data-col="2">
+                  <option value="">Select Item 2</option>
+                </select>
+              </th>
+
+              <th>
+                <select class="form-select compare-select" data-col="3">
+                  <option value="">Select Item 3</option>
+                </select>
+              </th>
+            </tr>
+          </thead>
+
+          <tbody id="tableBody">
+            <tr data-key="image">
+              <td class="sticky-left">Image</td>
+              <td class="cell-img"></td>
+              <td class="cell-img"></td>
+              <td class="cell-img"></td>
+            </tr>
+            <tr data-key="brand">
+              <td class="sticky-left">Brand</td>
+              <td>-</td><td>-</td><td>-</td>
+            </tr>
+            <tr data-key="category">
+              <td class="sticky-left">Category</td>
+              <td>-</td><td>-</td><td>-</td>
+            </tr>
+            <tr data-key="price">
+              <td class="sticky-left">Starting Price</td>
+              <td>-</td><td>-</td><td>-</td>
+            </tr>
+            <tr data-key="material">
+              <td class="sticky-left">Material</td>
+              <td>-</td><td>-</td><td>-</td>
+            </tr>
+            <tr data-key="dimensions">
+              <td class="sticky-left">Dimensions</td>
+              <td>-</td><td>-</td><td>-</td>
+            </tr>
+            <tr data-key="warranty">
+              <td class="sticky-left">Warranty</td>
+              <td>-</td><td>-</td><td>-</td>
+            </tr>
+            <tr data-key="delivery">
+              <td class="sticky-left">Delivery</td>
+              <td>-</td><td>-</td><td>-</td>
+            </tr>
+            <tr data-key="rating">
+              <td class="sticky-left">Rating</td>
+              <td>-</td><td>-</td><td>-</td>
+            </tr>
+            <tr data-key="highlights">
+              <td class="sticky-left">Highlights</td>
+              <td>-</td><td>-</td><td>-</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="hint">
+        Tip: shortlist products here before visiting showroom or product pages.
+      </div>
+    </div>
+  </section>
+  <script src="compare.js"></script>
+  <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="Images/logo copy.png" alt="">
+                </div>
+
+                <div class="contact-info">
+                    <p>Furniture That Lasts. Style That Inspires.
+                        Shop by brand • Compare • Download specs</p>
+                    <a href="contact.html" class="cta-button">Request for Quote</a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>COMPANY</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="About.html">About Us</a></li>
+                    <li><a href="Compare.html">Compare</a></li>
+                    <li><a href="contact.html">Contact US</a></li>
+                    <li><a href="">Facebook</a></li>
+                    <li><a href="">Instagram</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Brands</h4>
+                <ul>
+                    <li><a href="Durian.html">Durian</a></li>
+                    <li><a href="Ikea.html">Ikea</a></li>
+                    <li><a href="Interwood.html">Interwood</a></li>
+                    <li><a href="Habitt.html">Habitt</a></li>
+                    <li><a href="Master.html">Master</a></li>
+                    <li><a href="Premium.html">Premium+</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <a href="furniture.html">
+                    <h4>FURNITURE</h4>
+                </a>
+                <ul>
+                    <li><a href="furniture.html#sofas">Sofas & Sectionals</a></li>
+                    <li><a href="furniture.html#beds">Beds & Bedroom Sets</a></li>
+                    <li><a href="furniture.html#dining">Dining Sets</a></li>
+                    <li><a href="furniture.html#wardrobe">Wardrobes & Storage</a></li>
+                    <li><a href="furniture.html#office">Office Chairs & Study</a></li>
+                    <li><a href="furniture.html#decor">Home Decor</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+    integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+    crossorigin="anonymous"></script>
+</html>
